@@ -1,0 +1,3 @@
+select * from 
+{{ ref('src_listing')}} 
+where MINIMUM_NIGHTS < 1

@@ -1,0 +1,26 @@
+version: 2
+ 
+exposures: 
+  - name: deeksha_dashboard_report
+    label: deeksha_dashboard_report
+    type: dashboard
+    url: https://app.snowflake.com/us-east-1/zpc13811/#/dashboard_deeksha-dXuPqTOjG 
+    description: "this my new dashboard and I am really happy today"
+    depends_on: 
+      - ref('dim_host_cleansed')
+      - ref('dim_listing_cleansed')
+    owner: 
+      name: deeksha_capg
+      email: deeksha@gmail.com
+
+  - name: deeksha_dashboard_report2
+    label: deeksha_dashboard_report2
+    type: dashboard
+    url: https://www.facebook.com 
+    description: "this my new dashboard and I am really happy today"
+    depends_on: 
+      - ref('dim_host_cleansed')
+    owner: 
+      name: deeksha_capg
+      email: deeksha@gmail.com
+ 
